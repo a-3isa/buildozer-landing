@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Buildozer — Field-ready finance for construction sites</title>
+  <meta name="description" content="Buildozer is the mobile-first money tracker for contractors and site managers. Log expenses by voice, see real-time profit on every project, and work offline on any site. Bilingual English + Arabic." />
+  <meta name="theme-color" content="#0E1116" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Buildozer — Field-ready finance for construction sites" />
+  <meta property="og:description" content="Track every pound on every site — by voice, in seconds. The money tracker built for the jobsite, not the office." />
+  <meta property="og:image" content="assets/app_icon.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" type="image/png" href="assets/app_icon.png" />
+  <link rel="apple-touch-icon" href="assets/app_icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@600;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Blueprint grid backdrop -->
+  <div class="grid-backdrop" aria-hidden="true"></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Buildozer home">
+      <img src="assets/app_icon.png" alt="" class="brand-mark" width="36" height="36" />
+      <span class="brand-name">Buildozer</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#voice">Voice</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">
+        <span class="material-symbols-outlined">translate</span>
+        <span id="langLabel">العربية</span>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#get">Get the app</a>
+    </div>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="dot"></span> Built for the jobsite, not the office</span>
+        <h1 data-en="Track every pound on&nbsp;every site." data-ar="تابِع كل جنيه في كل موقع.">Track every pound on&nbsp;every site.</h1>
+        <p class="lede" data-en="Buildozer is the field-ready money tracker for contractors and site managers. Log an expense by voice in seconds, and watch each project's profit update in real time — even with no signal." data-ar="بيلدوزر هو متتبّع الأموال الجاهز للموقع للمقاولين ومديري المواقع. سجّل مصروفًا بصوتك في ثوانٍ، وشاهد ربح كل مشروع يتحدّث لحظيًا — حتى بدون إنترنت.">
+          Buildozer is the field-ready money tracker for contractors and site
+          managers. Log an expense by voice in seconds, and watch each project's
+          profit update in real time — even with no signal.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#get">
+            <span class="material-symbols-outlined">android</span>
+            <span data-en="Download for Android" data-ar="حمّل لأندرويد">Download for Android</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#voice">
+            <span class="material-symbols-outlined">play_circle</span>
+            <span data-en="See the voice flow" data-ar="شاهد الإدخال الصوتي">See the voice flow</span>
+          </a>
+        </div>
+        <ul class="hero-badges">
+          <li><span class="material-symbols-outlined">mic</span> <span data-en="Voice expense entry" data-ar="إدخال صوتي">Voice expense entry</span></li>
+          <li><span class="material-symbols-outlined">cloud_off</span> <span data-en="Offline-safe" data-ar="يعمل بلا إنترنت">Offline-safe</span></li>
+          <li><span class="material-symbols-outlined">language</span> <span data-en="Arabic + English" data-ar="عربي + إنجليزي">Arabic + English</span></li>
+        </ul>
+      </div>
+
+      <!-- Phone mockup: a live dashboard rendered in HTML -->
+      <div class="hero-device reveal" aria-hidden="true">
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="app-topbar">
+              <div class="ws">
+                <span class="ws-name">Cairo Co.</span>
+                <span class="material-symbols-outlined">expand_more</span>
+              </div>
+              <span class="material-symbols-outlined bell">notifications</span>
+            </div>
+            <div class="scope-pill"><span class="material-symbols-outlined">work</span> Villa October</div>
+
+            <div class="hero-net">
+              <div class="hn-label">Net this month</div>
+              <div class="hn-value"><span class="material-symbols-outlined up">trending_up</span> 918,000 <span class="cur">EGP</span></div>
+              <div class="hn-split">
+                <div class="split in"><span>Income</span><b>1,250,000</b></div>
+                <div class="split out"><span>Expenses</span><b>332,000</b></div>
+              </div>
+            </div>
+
+            <div class="stat-row">
+              <div class="stat"><span class="material-symbols-outlined">apartment</span><small>Active</small><b>3</b></div>
+              <div class="stat"><span class="material-symbols-outlined">savings</span><small>Budget</small><b>Healthy</b></div>
+            </div>
+
+            <div class="recent-head">Recent</div>
+            <div class="money-row">
+              <div class="mr-ic in"><span class="material-symbols-outlined">south_west</span></div>
+              <div class="mr-body"><b>Owner deposit</b><small>Villa October · Bank</small></div>
+              <div class="mr-amt in">+800,000<small>EGP</small></div>
+            </div>
+            <div class="money-row">
+              <div class="mr-ic out"><span class="material-symbols-outlined">north_east</span></div>
+              <div class="mr-body"><b>El-Nasr Supplies</b><small>Materials · Unpaid</small></div>
+              <div class="mr-amt out">−145,000<small>EGP</small></div>
+            </div>
+            <div class="money-row">
+              <div class="mr-ic out"><span class="material-symbols-outlined">engineering</span></div>
+              <div class="mr-body"><b>Worker wages</b><small>Site crew · 3 weeks</small></div>
+              <div class="mr-amt out">−62,000<small>EGP</small></div>
+            </div>
+
+            <div class="app-nav">
+              <span class="an active material-symbols-outlined">home</span>
+              <span class="an material-symbols-outlined">apartment</span>
+              <span class="fab material-symbols-outlined">add</span>
+              <span class="an material-symbols-outlined">receipt_long</span>
+              <span class="an material-symbols-outlined">menu</span>
+            </div>
+          </div>
+        </div>
+        <div class="device-tag">
+          <span class="material-symbols-outlined">bolt</span>
+          <span>The number you opened the app for is the first thing you see.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TRUST STRIP ============ -->
+    <section class="stats reveal">
+      <div class="stat-item"><b>&lt;10s</b><span data-en="to log an expense by voice" data-ar="لتسجيل مصروف بالصوت">to log an expense by voice</span></div>
+      <div class="stat-item"><b>100%</b><span data-en="offline-safe actions" data-ar="إجراءات تعمل بلا إنترنت">offline-safe actions</span></div>
+      <div class="stat-item"><b>2</b><span data-en="languages, full RTL" data-ar="لغتان بدعم كامل" >languages, full RTL</span></div>
+      <div class="stat-item"><b>0</b><span data-en="spreadsheets required" data-ar="جداول بيانات مطلوبة">spreadsheets required</span></div>
+    </section>
+
+    <!-- ============ PROBLEM ============ -->
+    <section class="band">
+      <div class="band-inner reveal">
+        <span class="section-kicker" data-en="The jobsite problem" data-ar="مشكلة الموقع">The jobsite problem</span>
+        <h2 data-en="Site money lives in pockets, texts, and memory." data-ar="أموال الموقع في الجيوب والرسائل والذاكرة.">Site money lives in pockets, texts, and memory.</h2>
+        <p class="band-lede" data-en="By the time numbers reach a spreadsheet, the project is weeks ahead and the margin is a guess. Buildozer captures the money the moment it moves — on site, in the field, in the language your crew speaks." data-ar="حين تصل الأرقام إلى جدول البيانات، يكون المشروع قد تقدّم بأسابيع والهامش مجرد تخمين. بيلدوزر يلتقط المال لحظة حركته — في الموقع وبلغة فريقك.">
+          By the time numbers reach a spreadsheet, the project is weeks ahead and
+          the margin is a guess. Buildozer captures the money the moment it moves
+          — on site, in the field, in the language your crew speaks.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="features" id="features">
+      <div class="section-head reveal">
+        <span class="section-kicker" data-en="Everything the site needs" data-ar="كل ما يحتاجه الموقع">Everything the site needs</span>
+        <h2 data-en="Finance software that thinks like a foreman." data-ar="برنامج مالي يفكّر كمهندس موقع.">Finance software that thinks like a foreman.</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card accent reveal">
+          <span class="fc-ic material-symbols-outlined">mic</span>
+          <h3 data-en="Voice expense pipeline" data-ar="مسار المصروف الصوتي">Voice expense pipeline</h3>
+          <p data-en="Record on site → transcribe → parse → confirm → save. Speak the cost while your hands are full; Buildozer files it in the right project and category." data-ar="سجّل في الموقع ← فرِّغ ← حلِّل ← أكِّد ← احفظ. انطق التكلفة ويداك مشغولتان، وبيلدوزر يرتّبها في المشروع والفئة الصحيحة.">Record on site → transcribe → parse → confirm → save. Speak the cost while your hands are full; Buildozer files it in the right project and category.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="fc-ic material-symbols-outlined">trending_up</span>
+          <h3 data-en="Real-time profit" data-ar="ربح لحظي">Real-time profit</h3>
+          <p data-en="Every expense and payment updates net profit, budget health, and expected final cost instantly — per project and workspace-wide." data-ar="كل مصروف ودفعة يحدّثان صافي الربح وحالة الميزانية والتكلفة النهائية المتوقعة فورًا.">Every expense and payment updates net profit, budget health, and expected final cost instantly — per project and workspace-wide.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="fc-ic material-symbols-outlined">cloud_off</span>
+          <h3 data-en="Offline-safe" data-ar="يعمل بلا إنترنت">Offline-safe</h3>
+          <p data-en="Basements, tunnels, remote plots — log freely with no signal. Everything queues and syncs the moment you're back online." data-ar="بدرومات وأنفاق ومواقع نائية — سجّل بحرّية بلا شبكة. كل شيء ينتظر ويتزامن فور عودة الاتصال.">Basements, tunnels, remote plots — log freely with no signal. Everything queues and syncs the moment you're back online.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="fc-ic material-symbols-outlined">language</span>
+          <h3 data-en="Bilingual, full RTL" data-ar="ثنائي اللغة، RTL كامل">Bilingual, full RTL</h3>
+          <p data-en="English and Arabic as first-class citizens, with proper right-to-left layout. Your whole crew reads the same numbers." data-ar="الإنجليزية والعربية بالكامل مع تخطيط صحيح من اليمين لليسار. كل فريقك يقرأ نفس الأرقام.">English and Arabic as first-class citizens, with proper right-to-left layout. Your whole crew reads the same numbers.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="fc-ic material-symbols-outlined">groups</span>
+          <h3 data-en="Workers & contractors" data-ar="العمال والمقاولون">Workers &amp; contractors</h3>
+          <p data-en="Track workers, contractors, equipment, transport and materials — with payment status (paid, partial, unpaid) on every line." data-ar="تابِع العمال والمقاولين والمعدات والنقل والمواد — مع حالة الدفع على كل بند.">Track workers, contractors, equipment, transport and materials — with payment status on every line.</p>
+        </article>
+        <article class="feature-card reveal">
+          <span class="fc-ic material-symbols-outlined">picture_as_pdf</span>
+          <h3 data-en="Reports that share" data-ar="تقارير قابلة للمشاركة">Reports that share</h3>
+          <p data-en="Export clean, professional PDF reports for any project or period, and hand owners a number they can trust." data-ar="صدّر تقارير PDF احترافية لأي مشروع أو فترة، وسلّم المُلّاك رقمًا يثقون به.">Export clean, professional PDF reports for any project or period, and hand owners a number they can trust.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ VOICE SHOWCASE ============ -->
+    <section class="voice" id="voice">
+      <div class="voice-copy reveal">
+        <span class="section-kicker" data-en="Signature feature" data-ar="الميزة المميّزة">Signature feature</span>
+        <h2 data-en="Say it once. It's booked." data-ar="قُلها مرة. تُسجَّل.">Say it once. It's booked.</h2>
+        <p data-en="The voice pipeline turns a spoken sentence into a structured, categorised expense you just confirm and save. No typing on a dusty screen, no losing receipts in a truck." data-ar="يحوّل المسار الصوتي جملة منطوقة إلى مصروف مُصنَّف تؤكّده وتحفظه فقط. بلا كتابة على شاشة مغبرّة، وبلا ضياع إيصالات.">
+          The voice pipeline turns a spoken sentence into a structured, categorised
+          expense you just confirm and save. No typing on a dusty screen, no losing
+          receipts in a truck.
+        </p>
+        <div class="pipeline">
+          <div class="pl-step"><span class="material-symbols-outlined">mic</span><b data-en="Record" data-ar="سجّل">Record</b></div>
+          <span class="pl-arrow material-symbols-outlined">arrow_forward</span>
+          <div class="pl-step"><span class="material-symbols-outlined">graphic_eq</span><b data-en="Transcribe" data-ar="فرِّغ">Transcribe</b></div>
+          <span class="pl-arrow material-symbols-outlined">arrow_forward</span>
+          <div class="pl-step"><span class="material-symbols-outlined">auto_awesome</span><b data-en="Parse" data-ar="حلِّل">Parse</b></div>
+          <span class="pl-arrow material-symbols-outlined">arrow_forward</span>
+          <div class="pl-step"><span class="material-symbols-outlined">check_circle</span><b data-en="Confirm" data-ar="أكِّد">Confirm</b></div>
+        </div>
+      </div>
+      <div class="voice-demo reveal" aria-hidden="true">
+        <div class="vd-card">
+          <div class="vd-mic"><span class="material-symbols-outlined">mic</span><span class="pulse"></span></div>
+          <div class="vd-transcript">"<span>Forty-five thousand for materials from El-Nasr, unpaid, on Villa October</span>"</div>
+          <div class="vd-parsed">
+            <div class="chip"><small>Amount</small><b>45,000 EGP</b></div>
+            <div class="chip"><small>Category</small><b>Materials</b></div>
+            <div class="chip"><small>Supplier</small><b>El-Nasr</b></div>
+            <div class="chip"><small>Status</small><b class="warn">Unpaid</b></div>
+            <div class="chip"><small>Project</small><b>Villa October</b></div>
+          </div>
+          <button class="btn btn-primary" type="button" tabindex="-1"><span class="material-symbols-outlined">check</span> Confirm &amp; save</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="how" id="how">
+      <div class="section-head reveal">
+        <span class="section-kicker" data-en="Up and running in minutes" data-ar="جاهز خلال دقائق">Up and running in minutes</span>
+        <h2 data-en="Three steps from install to insight." data-ar="ثلاث خطوات من التثبيت إلى الرؤية.">Three steps from install to insight.</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="step-n">01</span><h3 data-en="Create a project" data-ar="أنشئ مشروعًا">Create a project</h3><p data-en="Add your site, its contract value and budget. Invite your team to the same workspace." data-ar="أضف موقعك وقيمة عقده وميزانيته، وادعُ فريقك لنفس مساحة العمل.">Add your site, its contract value and budget. Invite your team to the same workspace.</p></div>
+        <div class="step reveal"><span class="step-n">02</span><h3 data-en="Log money as it moves" data-ar="سجّل المال أثناء حركته">Log money as it moves</h3><p data-en="Speak or tap expenses and payments on site. Categorise workers, materials, equipment and more." data-ar="انطق أو أدخِل المصروفات والدفعات في الموقع، وصنّف العمال والمواد والمعدات وغيرها.">Speak or tap expenses and payments on site. Categorise workers, materials, equipment and more.</p></div>
+        <div class="step reveal"><span class="step-n">03</span><h3 data-en="Read profit at a glance" data-ar="اقرأ الربح بنظرة">Read profit at a glance</h3><p data-en="Open the app to a live net figure, budget health and recent activity — then export a report when owners ask." data-ar="افتح التطبيق على صافي الربح الحيّ وحالة الميزانية والنشاط الأخير، وصدّر تقريرًا عند الحاجة.">Open the app to a live net figure, budget health and recent activity — then export a report when owners ask.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing" id="pricing">
+      <div class="section-head reveal">
+        <span class="section-kicker" data-en="Simple pricing" data-ar="تسعير بسيط">Simple pricing</span>
+        <h2 data-en="Start free. Upgrade when you scale." data-ar="ابدأ مجانًا. ترقَّ عند التوسّع.">Start free. Upgrade when you scale.</h2>
+      </div>
+      <div class="price-grid">
+        <div class="price-card reveal">
+          <div class="pc-head"><h3>Free</h3><div class="pc-price">EGP 0<span>/mo</span></div></div>
+          <p class="pc-sub" data-en="For a first site and small crews." data-ar="لأول موقع وفِرق صغيرة.">For a first site and small crews.</p>
+          <ul>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="Core project tracking" data-ar="تتبّع المشاريع الأساسي">Core project tracking</span></li>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="Voice expense entry" data-ar="إدخال صوتي">Voice expense entry</span></li>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="Offline-safe sync" data-ar="مزامنة تعمل بلا إنترنت">Offline-safe sync</span></li>
+          </ul>
+          <a class="btn btn-outline" href="#get" data-en="Get started" data-ar="ابدأ الآن">Get started</a>
+        </div>
+        <div class="price-card featured reveal">
+          <div class="pc-flag" data-en="Most popular" data-ar="الأكثر شيوعًا">Most popular</div>
+          <div class="pc-head"><h3>Pro</h3><div class="pc-price">EGP —<span>/mo</span></div></div>
+          <p class="pc-sub" data-en="Unlimited projects, reports and team." data-ar="مشاريع وتقارير وفريق بلا حدود.">Unlimited projects, reports and team.</p>
+          <ul>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="Unlimited projects" data-ar="مشاريع غير محدودة">Unlimited projects</span></li>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="PDF reports & exports" data-ar="تقارير وتصدير PDF">PDF reports &amp; exports</span></li>
+            <li><span class="material-symbols-outlined">check</span> <span data-en="Team roles & permissions" data-ar="أدوار وصلاحيات الفريق">Team roles &amp; permissions</span></li>
+          </ul>
+          <a class="btn btn-primary" href="#get" data-en="Upgrade to Pro" data-ar="الترقية إلى برو">Upgrade to Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="cta" id="get">
+      <div class="cta-card reveal">
+        <img src="assets/app_icon.png" alt="" class="cta-mark" width="72" height="72" />
+        <h2 data-en="Put the site's money in your pocket." data-ar="ضَع أموال الموقع في جيبك.">Put the site's money in your pocket.</h2>
+        <p data-en="Buildozer is a mobile-first app for Android. Track projects, log by voice, and know your profit — from the field." data-ar="بيلدوزر تطبيق يعتمد الهاتف أولًا لأندرويد. تابِع المشاريع، سجّل بالصوت، واعرف ربحك — من الموقع.">Buildozer is a mobile-first app for Android. Track projects, log by voice, and know your profit — from the field.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="#" id="downloadBtn">
+            <span class="material-symbols-outlined">android</span>
+            <span data-en="Download for Android" data-ar="حمّل لأندرويد">Download for Android</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/a-3isa/WizeSite" target="_blank" rel="noopener">
+            <span class="material-symbols-outlined">code</span>
+            <span data-en="View source" data-ar="شاهد المصدر">View source</span>
+          </a>
+        </div>
+        <small class="cta-note" data-en="Google Play release coming soon." data-ar="إصدار جوجل بلاي قريبًا.">Google Play release coming soon.</small>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="foot-brand">
+      <img src="assets/app_icon.png" alt="" width="28" height="28" />
+      <span>Buildozer</span>
+    </div>
+    <p class="foot-tag" data-en="Field-ready finance for construction." data-ar="تمويل جاهز للموقع للبناء.">Field-ready finance for construction.</p>
+    <div class="foot-links">
+      <a href="#features" data-en="Features" data-ar="المميزات">Features</a>
+      <a href="#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a>
+      <a href="https://github.com/a-3isa/WizeSite" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <small class="foot-copy">© <span id="year"></span> Buildozer. All rights reserved.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
